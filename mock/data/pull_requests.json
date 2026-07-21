@@ -1,0 +1,29 @@
+{
+  "DEMO/backend": [
+    {
+      "id": 1,
+      "title": "Add rate limiting to the public API",
+      "state": "OPEN",
+      "createdDate": 1752868800000,
+      "author": { "user": { "name": "ddeveloper", "displayName": "Dana Developer" } },
+      "reviewers": [
+        { "user": { "name": "areviewer", "displayName": "Alex Reviewer" } },
+        { "user": { "name": "rreviewer", "displayName": "Riley Reviewer" } }
+      ],
+      "links": { "self": [{ "href": "http://localhost:7990/projects/DEMO/repos/backend/pull-requests/1" }] }
+    }
+  ],
+  "DEMO/frontend": [
+    {
+      "id": 2,
+      "title": "Fix dark-mode flicker on the login page",
+      "state": "OPEN",
+      "createdDate": 1752955200000,
+      "author": { "user": { "name": "scoder", "displayName": "Sam Coder" } },
+      "reviewers": [
+        { "user": { "name": "areviewer", "displayName": "Alex Reviewer" } }
+      ],
+      "links": { "self": [{ "href": "http://localhost:7990/projects/DEMO/repos/frontend/pull-requests/2" }] }
+    }
+  ]
+}

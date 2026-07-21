@@ -1,0 +1,29 @@
+name: zulip-pr-notifier
+
+services:
+  bot:
+    build: .
+    env_file: .env
+    volumes:
+      - state:/data
+    restart: unless-stopped
+
+  # Fake Bitbucket Server for local demos, driven by mock/data/pull_requests.json.
+  # Start it with:  docker compose --profile demo up --build
+  mock-bitbucket:
+    build: ./mock
+    profiles: ["demo"]
+    volumes:
+      - ./mock/data:/data
+    ports:
+      - "7990:7990" # optional: lets you curl the mock from the host
+
+  # Unit tests:  docker compose --profile test run --rm tests
+  tests:
+    build:
+      context: .
+      target: test
+    profiles: ["test"]
+
+volumes:
+  state:
